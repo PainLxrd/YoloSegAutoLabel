@@ -6,8 +6,6 @@
 
 A desktop GUI application that uses YOLO segmentation models (e.g., `yolov8n-seg.pt`) to automatically generate **polygon-based annotations** in **LabelMe JSON format**. Perfect for bootstrapping instance segmentation datasets.
 
-> 💡 **Tip**: Use this tool with a trained `-seg.pt` model to get mask/polygon outputs instead of bounding boxes.
-
 ## 🖼️ Preview
 ![Application Preview](https://github.com/PainLxrd/YoloSegAutoLabel/blob/main/preview.png?raw=true)
 
